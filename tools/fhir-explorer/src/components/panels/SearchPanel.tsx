@@ -50,7 +50,7 @@ function pageNumbers(current: number, total: number): Array<number | "…"> {
   return [1, "…", current - 1, current, current + 1, "…", total];
 }
 
-/** Address page N by swapping `_page` on the self link, which carries the full query (the WSO2 server accepts any page). */
+/** Address page N by swapping `_page` on the self link, which carries the full query (the Choreo Labs server accepts any page). */
 function pageUrl(bundle: BundleLike | undefined, target: number): string | undefined {
   const self = bundle?.link?.find((link) => link.relation === "self")?.url;
   if (!self) return undefined;

@@ -36,7 +36,7 @@ async function connectToFhirMcp(): Promise<ToolSet> {
     for (const name of READ_ONLY_TOOL_NAMES) {
       const tool = availableTools[name];
       if (!tool) {
-        throw new Error(`WSO2 FHIR MCP Server did not expose the required '${name}' tool.`);
+        throw new Error(`Choreo Labs FHIR MCP Server did not expose the required '${name}' tool.`);
       }
       tools[name] = tool;
     }

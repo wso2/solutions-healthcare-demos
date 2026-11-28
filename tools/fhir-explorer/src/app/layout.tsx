@@ -25,9 +25,9 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "FHIR Explorer — Browse any FHIR R4 server",
   description:
-    "Interactive UI for exploring FHIR R4 servers with a read-only AI assistant powered by the WSO2 FHIR MCP Server.",
+    "Interactive UI for exploring FHIR R4 servers with a read-only AI assistant powered by the Choreo Labs FHIR MCP Server.",
   icons: {
-    icon: { url: "/icons/fhir-server.svg", type: "image/svg+xml" },
+    icon: { url: "/icons/choreo-labs-mark.svg", type: "image/svg+xml" },
   },
 };
 

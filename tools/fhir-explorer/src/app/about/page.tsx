@@ -26,7 +26,14 @@ export default function AboutPage() {
     <div className="min-h-screen bg-background">
       <header className="border-b bg-card">
         <div className="mx-auto flex max-w-3xl items-center gap-3 px-4 py-3">
-          <Image src="/icons/fhir-server.svg" alt="" width={32} height={32} priority />
+          <Image
+            src="/icons/choreo-labs-logo.webp"
+            alt="Choreo Labs"
+            width={400}
+            height={74}
+            priority
+            className="h-6 w-auto"
+          />
           <span className="text-lg font-semibold">About</span>
           <Link
             href="/"

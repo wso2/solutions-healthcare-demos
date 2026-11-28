@@ -54,7 +54,7 @@ export function PoweredBy({ compact = false }: PoweredByProps) {
         rel="noreferrer"
         className="inline-flex items-center gap-1 font-medium text-foreground/75 hover:text-primary hover:underline"
       >
-        WSO2 FHIR MCP Server
+        Choreo Labs FHIR MCP Server
         <ExternalLink className="size-3" />
       </a>
     </div>
