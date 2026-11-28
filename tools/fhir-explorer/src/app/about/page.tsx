@@ -27,12 +27,12 @@ export default function AboutPage() {
       <header className="border-b bg-card">
         <div className="mx-auto flex max-w-3xl items-center gap-3 px-4 py-3">
           <Image
-            src="/icons/choreo-labs-logo.webp"
+            src="/icons/choreo-labs-mark.svg"
             alt="Choreo Labs"
-            width={400}
-            height={74}
+            width={32}
+            height={32}
             priority
-            className="h-6 w-auto"
+            className="dark:invert"
           />
           <span className="text-lg font-semibold">About</span>
           <Link

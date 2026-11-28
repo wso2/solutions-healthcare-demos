@@ -26,12 +26,12 @@ export function BaseUrlBar() {
         <div className="flex flex-wrap items-center gap-3">
           <div className="flex items-center gap-3 pr-1">
             <Image
-              src="/icons/choreo-labs-logo.webp"
+              src="/icons/choreo-labs-mark.svg"
               alt="Choreo Labs"
-              width={400}
-              height={74}
+              width={36}
+              height={36}
               priority
-              className="h-7 w-auto"
+              className="dark:invert"
             />
             <div>
               <span className="text-xl font-semibold">FHIR Explorer</span>
