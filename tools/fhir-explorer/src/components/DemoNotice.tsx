@@ -18,9 +18,9 @@ import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-export const HEALTHCARE_URL = "https://wso2.com/solutions/healthcare/";
+export const HEALTHCARE_URL = "https://choreolabs.com/solutions/healthcare/";
 export const FHIR_SERVER_URL = "https://github.com/wso2/fhir-server";
-export const CONTACT_URL = "https://wso2.com/contact/?ref=Healthcare";
+export const CONTACT_URL = "https://choreolabs.com/contact/";
 
 export function TextLink({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -38,10 +38,10 @@ export function TextLink({ href, children }: { href: string; children: ReactNode
 export function DemoIntro() {
   return (
     <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
-      You are accessing the <TextLink href={HEALTHCARE_URL}>WSO2 Open Healthcare</TextLink> FHIR
-      Explorer demo site, connected to a public demo{" "}
-      <TextLink href={FHIR_SERVER_URL}>WSO2 FHIR server</TextLink> (R4). This site is provided for
-      evaluation and testing of the WSO2 FHIR server.
+      You are accessing the <TextLink href={HEALTHCARE_URL}>Choreo Labs Open Healthcare</TextLink>{" "}
+      FHIR Explorer demo site, connected to a public demo{" "}
+      <TextLink href={FHIR_SERVER_URL}>Choreo Labs FHIR server</TextLink> (R4). This site is
+      provided for evaluation and testing of the Choreo Labs FHIR server.
     </p>
   );
 }
@@ -76,7 +76,8 @@ export function DemoCta() {
   return (
     <section className="flex flex-wrap items-center justify-between gap-3">
       <p className="max-w-xl text-sm text-muted-foreground">
-        Running this in production? WSO2 offers supported, hosted deployments of Open Healthcare.
+        Running this in production? Choreo Labs offers supported, hosted deployments of Open
+        Healthcare.
       </p>
       <Button asChild size="sm">
         <a href={CONTACT_URL} target="_blank" rel="noreferrer">

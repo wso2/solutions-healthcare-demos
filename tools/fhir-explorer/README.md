@@ -1,9 +1,9 @@
 # FHIR Explorer
 
-FHIR Explorer is a feature-rich client for the WSO2 FHIR Server. It supports
+FHIR Explorer is a feature-rich client for the Choreo Labs FHIR Server. It supports
 inspecting capabilities, searching and reading resources, creating and modifying
 data, and invoking FHIR operations. FHIR Chat queries the same server through one
-standalone WSO2 FHIR MCP Server.
+standalone Choreo Labs FHIR MCP Server.
 
 ![FHIR Explorer](../../assets/fhir-explorer.png)
 
@@ -33,7 +33,7 @@ Start the complete stack:
 docker compose up --build
 ```
 
-Open `http://localhost:3000` in a browser. The WSO2 FHIR Server is available at
+Open `http://localhost:3000` in a browser. The Choreo Labs FHIR Server is available at
 `http://localhost:9090/fhir/r4` and the MCP endpoint at `http://localhost:8000/mcp/`.
 Set `FHIR_EXPLORER_HOST_PORT` or `FHIR_MCP_HOST_PORT` before starting Compose to use
 different host ports.

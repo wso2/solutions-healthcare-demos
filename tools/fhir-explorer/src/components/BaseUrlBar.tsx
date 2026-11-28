@@ -14,9 +14,9 @@
 // specific language governing permissions and limitations
 // under the License.
 
-import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink, Github, Info } from "lucide-react";
+import { ChoreoMark } from "./ChoreoMark";
 import { RequestHistoryMenu } from "./RequestHistoryMenu";
 
 export function BaseUrlBar() {
@@ -25,7 +25,7 @@ export function BaseUrlBar() {
       <div className="mx-auto max-w-7xl px-4 py-3">
         <div className="flex flex-wrap items-center gap-3">
           <div className="flex items-center gap-3 pr-1">
-            <Image src="/icons/fhir-server.svg" alt="" width={36} height={36} priority />
+            <ChoreoMark className="size-9" />
             <div>
               <span className="text-xl font-semibold">FHIR Explorer</span>
               <div className="flex flex-wrap items-center gap-1 text-[11px] text-muted-foreground">
@@ -36,7 +36,7 @@ export function BaseUrlBar() {
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 font-medium text-foreground/75 hover:text-primary hover:underline"
                 >
-                  WSO2 FHIR Server
+                  Choreo Labs FHIR Server
                   <ExternalLink className="size-3" />
                 </a>
               </div>
@@ -54,8 +54,8 @@ export function BaseUrlBar() {
               href="https://github.com/wso2/fhir-server"
               target="_blank"
               rel="noreferrer"
-              aria-label="WSO2 FHIR Server on GitHub"
-              title="WSO2 FHIR Server on GitHub"
+              aria-label="Choreo Labs FHIR Server on GitHub"
+              title="Choreo Labs FHIR Server on GitHub"
               className="rounded-md p-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
             >
               <Github className="size-5" />

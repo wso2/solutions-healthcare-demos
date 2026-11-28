@@ -55,7 +55,7 @@ export function encodeBlockedError(): string {
   return BLOCKED_ERROR_PREFIX;
 }
 
-// Normalize the gateway's X-RateLimit-Reset header into an ISO timestamp. WSO2's
+// Normalize the gateway's X-RateLimit-Reset header into an ISO timestamp. Choreo Labs'
 // advanced-ratelimit emits either a Unix epoch (seconds) or a delta-in-seconds;
 // treat small values as a delta from now, large ones as an absolute epoch.
 export function resetAtFromHeader(value: string | undefined | null): string | null {

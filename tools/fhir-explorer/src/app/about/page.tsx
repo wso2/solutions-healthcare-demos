@@ -16,9 +16,9 @@
 
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
+import { ChoreoMark } from "@/components/ChoreoMark";
 import { DemoNotice } from "@/components/DemoNotice";
 
 export default function AboutPage() {
@@ -26,7 +26,7 @@ export default function AboutPage() {
     <div className="min-h-screen bg-background">
       <header className="border-b bg-card">
         <div className="mx-auto flex max-w-3xl items-center gap-3 px-4 py-3">
-          <Image src="/icons/fhir-server.svg" alt="" width={32} height={32} priority />
+          <ChoreoMark className="size-8" />
           <span className="text-lg font-semibold">About</span>
           <Link
             href="/"
